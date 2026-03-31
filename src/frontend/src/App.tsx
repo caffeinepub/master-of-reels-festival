@@ -168,7 +168,7 @@ export default function App() {
           <motion.div variants={fadeUp} className="mb-6">
             <img
               src="/assets/copy_of_the_masters_of_reels_-_1_-_edited-019d3ecd-daed-77b3-a097-9ab97e65a748.png"
-              alt="The Master of Reels Festival Logo"
+              alt="The Master of Reels Competition Logo"
               className="w-32 h-32 md:w-40 md:h-40 object-contain mx-auto"
               style={{
                 filter: "drop-shadow(0 4px 24px oklch(0.76 0.12 78 / 40%))",
@@ -194,7 +194,7 @@ export default function App() {
                 letterSpacing: "0.04em",
               }}
             >
-              International Reels Festival
+              International Reels Competition
             </span>
           </motion.h1>
 
@@ -393,7 +393,7 @@ export default function App() {
                       each entry per category
                     </p>
                     <a
-                      href="https://www.paypal.com/ncp/payment/3J926BUUEHDUY"
+                      href="https://www.paypal.com/ncp/payment/KQ6QB7MSJHY3S"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-sm mt-2 inline-block underline underline-offset-2 hover:opacity-80 transition-opacity"
@@ -470,39 +470,6 @@ export default function App() {
                 </motion.li>
               ))}
             </motion.ol>
-
-            {/* Festhome submission button */}
-            <motion.div variants={fadeUp} className="mt-10 text-center">
-              <p
-                className="text-sm mb-4 font-cinzel tracking-wider uppercase"
-                style={{ color: "oklch(0.76 0.12 78)" }}
-              >
-                Also available on Festhome
-              </p>
-              <div className="flex flex-col items-center gap-3">
-                <a
-                  href="https://festhome.com/f/10256"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-block hover:opacity-80 transition-opacity"
-                >
-                  <img
-                    alt="Submit your film"
-                    src="https://festhomedocs.com/img/logos/buttons/festhome_orange.png"
-                    className="h-10"
-                  />
-                </a>
-                <a
-                  href="https://festhome.com/festival/the-master-of-reels-international-reels-festival"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs underline underline-offset-2 hover:opacity-80 transition-opacity"
-                  style={{ color: "oklch(0.65 0.03 85)" }}
-                >
-                  View Festival on Festhome →
-                </a>
-              </div>
-            </motion.div>
           </motion.div>
         </div>
       </section>
@@ -642,7 +609,7 @@ export default function App() {
               className="font-cinzel text-sm tracking-wider mt-1"
               style={{ color: "oklch(0.76 0.12 78)" }}
             >
-              International Reels Festival
+              International Reels Competition
             </p>
           </div>
 
@@ -706,8 +673,8 @@ export default function App() {
 
           <div className="text-center space-y-2">
             <p className="text-xs" style={{ color: "oklch(0.65 0.03 85)" }}>
-              &copy; 2026 The Master of Reels International Reels Festival. All
-              Rights Reserved.
+              &copy; 2026 The Master of Reels International Reels Competition.
+              All Rights Reserved.
             </p>
             <p className="text-xs" style={{ color: "oklch(0.5 0.02 240)" }}>
               &copy; {new Date().getFullYear()}. Built with love using{" "}
