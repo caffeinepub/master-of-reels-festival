@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Festival palette */
+    --festival-navy-deep: 0.17 0.042 240;
+    --festival-navy: 0.21 0.048 238;
+    --festival-navy-mid: 0.26 0.05 238;
+    --festival-gold: 0.76 0.12 78;
+    --festival-gold-light: 0.82 0.11 82;
+    --festival-cream: 0.93 0.03 85;
+    --festival-cream-dark: 0.88 0.03 80;
+
+    /* shadcn tokens – dark-themed */
+    --background: 0.17 0.042 240;
+    --foreground: 0.93 0.03 85;
+    --card: 0.21 0.048 238;
+    --card-foreground: 0.93 0.03 85;
+    --popover: 0.21 0.048 238;
+    --popover-foreground: 0.93 0.03 85;
+    --primary: 0.76 0.12 78;
+    --primary-foreground: 0.17 0.042 240;
+    --secondary: 0.26 0.05 238;
+    --secondary-foreground: 0.93 0.03 85;
+    --muted: 0.26 0.05 238;
+    --muted-foreground: 0.65 0.03 85;
+    --accent: 0.76 0.12 78;
+    --accent-foreground: 0.17 0.042 240;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    --border: 0.76 0.12 78 / 30%;
+    --input: 0.26 0.05 238;
+    --ring: 0.76 0.12 78;
+    --sidebar: 0.17 0.042 240;
+    --sidebar-foreground: 0.93 0.03 85;
+    --sidebar-primary: 0.76 0.12 78;
+    --sidebar-primary-foreground: 0.17 0.042 240;
+    --sidebar-accent: 0.26 0.05 238;
+    --sidebar-accent-foreground: 0.93 0.03 85;
+    --sidebar-border: 0.76 0.12 78 / 30%;
+    --sidebar-ring: 0.76 0.12 78;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", "General Sans", sans-serif;
+  }
+
+  .font-cinzel {
+    font-family: "Cinzel", serif;
+  }
+}
